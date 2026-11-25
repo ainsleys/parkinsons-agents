@@ -13,7 +13,7 @@ Expected result dates for every trial in the data, soonest first. `ACTUAL` means
 | High-dose ambroxol in GBA1 PD (Agyany) ([NCT06193421](https://clinicaltrials.gov/study/NCT06193421)) | TERMINATED | 2026-03-30 | ACTUAL | no | completed, results not yet posted on the registry |
 | BEACON ([NCT06602193](https://clinicaltrials.gov/study/NCT06602193)) | ACTIVE_NOT_RECRUITING | 2027-03 | ESTIMATED | no |  |
 | BHV-8000 phase 2/3 ([NCT06976268](https://clinicaltrials.gov/study/NCT06976268)) | RECRUITING | 2027-08 | ESTIMATED | no |  |
-| DAPA-PD ([ISRCTN16806940](https://www.isrctn.com/ISRCTN16806940)) | recruiting (derived from recruitment dates) | 2028-02-28 | overall end date (ISRCTN) | no |  |
+| DAPA-PD ([ISRCTN16806940](https://www.isrctn.com/ISRCTN16806940)) | recruiting (derived from recruitment dates) | 2028-06-30 | overall end date (ISRCTN) | no |  |
 | REGENERATE-PD ([NCT06285643](https://clinicaltrials.gov/study/NCT06285643)) | ACTIVE_NOT_RECRUITING | 2028-08-31 | ESTIMATED | no |  |
 | exPDite-2 ([NCT06944522](https://clinicaltrials.gov/study/NCT06944522)) | RECRUITING | 2028-10 | ESTIMATED | no |  |
 | ASPro-PD ([NCT05778617](https://clinicaltrials.gov/study/NCT05778617)) | RECRUITING | 2029-02 | ESTIMATED | no |  |

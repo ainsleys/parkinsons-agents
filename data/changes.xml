@@ -3,8 +3,29 @@
 <title>Parkinson's trial registry changes</title>
 <link href="https://github.com/ainsleys/parkinsons-agents/blob/main/data/changes.yaml"/>
 <id>https://github.com/ainsleys/parkinsons-agents/data/changes.xml</id>
-<updated>2026-11-20T06:30:00Z</updated>
+<updated>2026-11-25T06:30:00Z</updated>
 <author><name>registry-bot (scripts/pull_registry.py)</name></author>
+<entry>
+<title>DAPA-PD: date change</title>
+<link href="https://www.isrctn.com/ISRCTN16806940"/>
+<id>https://github.com/ainsleys/parkinsons-agents/changes/ISRCTN16806940/2026-11-25/date_change/7d82d3e4</id>
+<updated>2026-11-25T06:30:00Z</updated>
+<summary>recruitment start 2025-02-01 -&gt; 2026-02-02 (registry record updated date not given; navigation, not medical advice; a human re-verifies before the guide changes)</summary>
+</entry>
+<entry>
+<title>DAPA-PD: date change</title>
+<link href="https://www.isrctn.com/ISRCTN16806940"/>
+<id>https://github.com/ainsleys/parkinsons-agents/changes/ISRCTN16806940/2026-11-25/date_change/3e035908</id>
+<updated>2026-11-25T06:30:00Z</updated>
+<summary>overall end date 2028-02-28 -&gt; 2028-06-30 (registry record updated date not given; navigation, not medical advice; a human re-verifies before the guide changes)</summary>
+</entry>
+<entry>
+<title>DAPA-PD: eligibility change</title>
+<link href="https://www.isrctn.com/ISRCTN16806940"/>
+<id>https://github.com/ainsleys/parkinsons-agents/changes/ISRCTN16806940/2026-11-25/eligibility_change/c3865592</id>
+<updated>2026-11-25T06:30:00Z</updated>
+<summary>inclusion or exclusion text changed; re-verify the eligibility block in data/trials.yaml (registry record updated date not given; navigation, not medical advice; a human re-verifies before the guide changes)</summary>
+</entry>
 <entry>
 <title>BHV-8000 phase 2/3: site added</title>
 <link href="https://clinicaltrials.gov/study/NCT06976268"/>

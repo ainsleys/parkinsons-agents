@@ -84,9 +84,9 @@
   name: "DAPA-PD"
   registry_status: "recruiting (derived from recruitment dates)"
   why_stopped: null
-  primary_completion: "2028-02-28"
+  primary_completion: "2028-06-30"
   primary_completion_type: "overall end date (ISRCTN)"
-  study_completion: "2028-02-28"
+  study_completion: "2028-06-30"
   results_posted: false
   results_first_posted: null
   registry_last_updated: null

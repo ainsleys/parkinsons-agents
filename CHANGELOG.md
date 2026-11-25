@@ -2,6 +2,12 @@
 
 Newest first. Agents can poll this file to see what changed.
 
+## 2026-11-25 (registry changes, automated)
+
+- **DAPA-PD** (ISRCTN16806940): recruitment start 2025-02-01 -> 2026-02-02. Registry updated date not given; needs re-verification in `data/trials.yaml`.
+- **DAPA-PD** (ISRCTN16806940): overall end date 2028-02-28 -> 2028-06-30. Registry updated date not given; needs re-verification in `data/trials.yaml`.
+- **DAPA-PD** (ISRCTN16806940): inclusion or exclusion text changed; re-verify the eligibility block in data/trials.yaml. Registry updated date not given; needs re-verification in `data/trials.yaml`.
+
 ## 2026-11-20 (registry changes, automated)
 
 - **BHV-8000 phase 2/3** (NCT06976268): new site Site-078, Tampa, Florida, United States (RECRUITING). Registry updated 2026-11-20; needs re-verification in `data/trials.yaml`.

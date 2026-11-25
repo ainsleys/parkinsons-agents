@@ -1,5 +1,5 @@
 <allTrials totalCount="1" xmlns="http://www.67bricks.com/isrctn"><fullTrial>
-  <trial lastUpdated="2026-03-24T13:45:21.589090979Z" version="43" isPublished="true" publicIdentifierType="isrctn" publicIdentifierCanonical="ISRCTN16806940" publicIdentifierDateAssigned="2025-03-11T08:48:57.406873Z">
+  <trial lastUpdated="2026-11-25T14:26:12.977225743Z" version="46" isPublished="true" publicIdentifierType="isrctn" publicIdentifierCanonical="ISRCTN16806940" publicIdentifierDateAssigned="2025-03-11T08:48:57.406873Z">
     <isrctn dateAssigned="2025-03-11T08:48:57.406873Z">16806940</isrctn>
     <trialDescription thirdPartyFilesAcknowledgement="false">
       <acknowledgment>true</acknowledgment>
@@ -43,7 +43,7 @@ Where is the study run from?
 Cambridge Clinical Trials Unit (UK)
 
 When is the study starting and how long is it expected to run for?
-January 2025 to February 2028
+February 2026 to June 2028
 
 Who is funding the study?
 Cure Parkinson's Trust (UK)
@@ -51,9 +51,28 @@ Cure Parkinson's Trust (UK)
 Who is the main contact?
 Dr Caroline Williams-Gray, cuh.dapa-pd.trial@nhs.net</plainEnglishSummary>
       <primaryOutcomes/>
-      <primaryOutcome>The number of adverse events (AEs) recorded during the 6-month double-blind treatment period, assessed at screening, baseline, day 1, and weeks 2, 4, 6, 12, 18, 23 and 26</primaryOutcome>
+      <primaryOutcome>Current primary outcome(s) as of 25/11/2026: 
+
+The number of adverse events (AEs) recorded during the 6-month double-blind treatment period.
+
+_____
+
+Previous primary outcome(s):
+
+The number of adverse events (AEs) recorded during the 6-month double-blind treatment period, assessed at screening, baseline, day 1, and weeks 2, 4, 6, 12, 18, 23 and 26</primaryOutcome>
       <secondaryOutcomes/>
-      <secondaryOutcome>1. Change in [18F]-DPA-714 non-displaceable binding potential (BPND) in subcortical and cortical regions of interest between baseline and week 23.
+      <secondaryOutcome>Current key secondary outcome(s) as of 25/11/2026: 
+
+1. Change in [18F]-DPA-714 non-displaceable binding potential (BPND) in the whole brain, subcortical and cortical regions of interest between baseline and 6 months of treatment.
+2. Change in levels of inflammatory biomarkers in blood including hsCRP, IL-1B, IL-18, IL-6, interferon (IFN)-gamma, tumour necrosis factor (TNF)-alpha, ASC specks and the neurodegenerative marker neurofilament light chain (NfL) over 6 months of treatment.
+3. Change in levels of inflammatory biomarkers in CSF including hsCRP, IL-1B, IL-18, IL-6, IFN-gamma, TNF-alpha, ASC specks and the neurodegenerative marker NfL, over 6 months of treatment.
+4. Pharmacokinetics as measured by changes in plasma dapansutrile concentrations and population pharmacokinetic (PK) parameters over 6 months of treatment. CSF levels will also be measured in select participants
+
+_____
+
+Previous key secondary outcome(s):
+
+1. Change in [18F]-DPA-714 non-displaceable binding potential (BPND) in subcortical and cortical regions of interest between baseline and week 23.
 2. Change in levels of inflammatory biomarkers in blood including hsCRP, IL-1β, IL-18, IL-6, interferon (IFN)-gamma, tumour necrosis factor (TNF)-alpha, ASC specks over 6 months of treatment, measured at day 1, and weeks 6, 18 and 26.
 3. Change in levels of inflammatory biomarkers in CSF including hsCRP, IL-1β, IL-18, IL-6, IFNgamma, TNF-alpha, ASC specks over 6 months of treatment, measured at baseline and week 26.
 4. Pharmacokinetics as measured by changes in plasma dapansutrile concentrations and population pharmacokinetic (PK) parameters between baseline and end of treatment, measured at day 1, and weeks 6, 18 and 26. CSF levels will also be measured in select participants, at baseline and week 26</secondaryOutcome>
@@ -93,7 +112,7 @@ Dr Caroline Williams-Gray, cuh.dapa-pd.trial@nhs.net</plainEnglishSummary>
 	<trialType>Efficacy</trialType>
 	<trialType>Safety</trialType>
       </trialTypes>
-      <overallEndDate>2028-02-28T00:00:00.000Z</overallEndDate>
+      <overallEndDate>2028-06-30T00:00:00.000Z</overallEndDate>
     </trialDesign>
     <participants>
       <recruitmentCountries>
@@ -115,7 +134,31 @@ Hills Road</address>
       <participantTypes>
 	<participantType>Patient</participantType>
       </participantTypes>
-      <inclusion>1. Have given written informed consent to participate
+      <inclusion>Current key inclusion criteria as of 25/11/2026: 
+
+1. Have given written informed consent to participate
+2. Be aged between 50 and 80 years (inclusive) at the time of the screening visit
+3. Be a fluent English speaker
+4. Have a diagnosis of clinically established early Parkinson's disease (PD) according to the Movement Disorder Society Criteria for Clinically Established Early Parkinson’s Disease
+5. Have a disease duration of less than 5 years at the time of screening visit
+6. Have early-stage PD, defined as Hoehn and Yahr stage ≤2
+7. Be PD drug naïve or be receiving a stable dose of dopaminergic therapy for at least 3 months prior to the screening visit, or between screening and baseline
+8. Have high sensitivity C-reactive protein ≥ 1 mg/L on a blood test done within 2 years prior to, or at, the screening visit
+9. Have adequate organ function, as defined below (to be rechecked prior to baseline/investigational medicinal product [IMP] initiation if &gt;42 days from screening visit):
+9.1. Haemoglobin ≥110 g/L
+9.2. Platelet count ≥130 × 10^9/L
+9.3. Neutrophil count ≥1.5 × 10^9/L
+9.4. Renal function: estimated glomerular filtration rate (eGFR) &gt;45 mL/min/1.73m²
+9.5. Hepatic function: alanine aminotransferase (ALT) and bilirubin &lt; 1.5 times the institutional upper limit of normal
+9.6. Thyroid function: thyroid stimulating hormone (TSH) within normal range; or if TSH is abnormal, free T4 within normal range
+9.7. Corrected calcium ≤ institutional upper limit of normal
+9.8. Alkaline phosphatase (ALP) &lt; 1.5 times the institutional upper limit of normal
+
+_____
+
+Previous key inclusion criteria:
+
+1. Have given written informed consent to participate
 2. Be aged between 50 and 80 years (inclusive) at the time of the screening visit
 3. Be a fluent English speaker
 4. Have a diagnosis of clinically established early Parkinson's disease (PD) according to the Movement Disorder Society Criteria for Clinically Established Early Parkinson’s Disease
@@ -138,7 +181,37 @@ Hills Road</address>
       <gender>All</gender>
       <targetEnrolment>36</targetEnrolment>
       <totalFinalEnrolment>0</totalFinalEnrolment>
-      <exclusion>1. Low affinity binder for TSPO ligands based on genotyping for single nucleotide polymorphism (SNP) rs6971.
+      <exclusion>Current key exclusion criteria as of 25/11/2026: 
+
+1. Low affinity binder for TSPO ligands based on genotyping for single nucleotide polymorphism (SNP) rs6971
+2. Any use of immunomodulatory drugs or biologic agents (such as azathioprine, mycophenolate, methotrexate, ciclosporin, cyclophosphamide etc.) within 12 months prior to screening visit, or between screening and baseline.
+3. Any previous use of rituximab or alemtuzumab at any time
+4. Treatment with oral corticosteroids for greater than 2 weeks within 12 months prior to screening visit, or any oral or injected steroid use within 3 months prior to screening visit, or between screening and baseline
+5. Regular use of non-steroidal anti-inflammatory drugs (NSAIDs) – including aspirin &gt;75 mg, naproxen, ibuprofen and meloxicam – on more than 2 days per week
+6. Clinically significant inflammatory or autoimmune disease
+7. Chronic or latent infection
+8. Severe infection requiring the use of parenteral antimicrobial agents within 2 months prior to screening visit, or between screening and baseline
+9. Skin, solid organ or haematological malignancy which is active* at screening, or between screening and baseline (*defined as cancer which is under active management, with the exception of low-grade malignancy under observation or hormonal treatment)
+10. The inability to take or swallow oral medication
+11. Parkinson’s Disease Dementia according to Movement Disorder Society (MDS) PD Dementia criteria
+12. A known genetic mutation associated with PD
+13. A positive test for human immunodeficiency virus (HIV), hepatitis B (HBV)/C (HCV) or syphilis
+14. Chronic liver disease
+15. Any concurrent medical or psychiatric condition or disease that is likely to interfere with the trial procedures or results, or that in the opinion of the investigator, would constitute a hazard for participating in this trial
+16. Women of childbearing potential – female participants must be surgically sterile or be post-menopausal. A post-menopausal state is defined as no menses for 12 months without an alternative medical cause
+17. Male participants must be surgically sterile or must agree to use effective contraception (as specified in the trial protocol) during the period of therapy and for 6 months after the last dose of the trial treatment
+18. Known hypersensitivity to dapansutrile or its excipients
+19. Received an investigational drug or used an invasive investigational medical device within 12 weeks before the screening assessment, or is currently enrolled in another interventional investigational trial. Participants currently enrolled in other observational studies may be recruited
+20. Contraindications to PET-magnetic resonance imaging (MRI) scanning including metal implants, claustrophobia or inability to lie flat for 90 minutes
+21. Concomitant treatment with any medications that could interfere with [18F]-DPA714 binding (e.g., certain benzodiazepines), with the exception of medications which can be safely withheld for an appropriate washout period prior to imaging at the investigator’s discretion
+22. Current use of any drugs of abuse or average alcohol intake of &gt;21 units per week over the last 3 months
+23. Any other significant disease, disability or investigation result which, in the opinion of the Chief Investigator (CI), may either put the participant at risk, or may influence the result of the trial, or the participant’s ability to participate in the trial
+
+_____
+
+Previous key exclusion criteria:
+
+1. Low affinity binder for TSPO ligands based on genotyping for single nucleotide polymorphism (SNP) rs6971.
 2. Any use of immunomodulatory drugs or biologic agents (such as azathioprine, mycophenolate, methotrexate, ciclosporin, cyclophosphamide etc.) within 12 months prior to screening visit, or between screening and baseline.
 3. Any previous use of rituximab or alemtuzumab at any time.
 4. Treatment with oral corticosteroids for greater than 2 weeks within 12 months prior to screening visit, or any oral or injected steroid use within 3 months prior to screening visit, or between screening and baseline.
@@ -161,7 +234,7 @@ Hills Road</address>
 21. Concomitant treatment with any medications that could interfere with [18F]-DPA714 binding (e.g., benzodiazepines).
 22. Current use of any drugs of abuse or average alcohol intake of &gt;21 units per week over the last 3 months.
 23. Any other significant disease, disability or investigation result which, in the opinion of the Chief Investigator (CI), may either put the participant at risk, or may influence the result of the trial, or the participant’s ability to participate in the trial.</exclusion>
-      <recruitmentStart>2025-02-01T00:00:00.000Z</recruitmentStart>
+      <recruitmentStart>2026-02-02T00:00:00.000Z</recruitmentStart>
       <recruitmentEnd>2027-02-28T00:00:00.000Z</recruitmentEnd>
       <recruitmentStartStatusOverride/>
       <recruitmentStatusOverride/>
