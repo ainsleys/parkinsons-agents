@@ -2137,7 +2137,7 @@
       "lat": 36.72016,
       "lon": -4.42034
      },
-     "status": "RECRUITING",
+     "status": "WITHDRAWN",
      "zip": "29009"
     },
     {
@@ -2453,10 +2453,10 @@
     "hasExpandedAccess": false
    },
    "lastUpdatePostDateStruct": {
-    "date": "2026-11-05",
+    "date": "2026-12-04",
     "type": "ACTUAL"
    },
-   "lastUpdateSubmitDate": "2026-11-04",
+   "lastUpdateSubmitDate": "2026-12-03",
    "overallStatus": "RECRUITING",
    "primaryCompletionDateStruct": {
     "date": "2029-06-30",
@@ -2466,7 +2466,7 @@
     "date": "2025-11-24",
     "type": "ACTUAL"
    },
-   "statusVerifiedDate": "2026-11",
+   "statusVerifiedDate": "2026-12",
    "studyFirstPostDateStruct": {
     "date": "2025-09-15",
     "type": "ACTUAL"

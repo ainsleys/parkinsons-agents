@@ -3,6 +3,17 @@
 # results posted. Agents: poll this file or data/changes.xml; scripts/match.py reports entries near a person.
 # A human still re-verifies the trial in data/trials.yaml before its `verified` date moves. Do not edit by hand.
 
+- date_observed: 2026-12-04
+  registry_id: "NCT07174310"
+  trial: "PARAISO"
+  kind: "site_status_change"
+  detail: "Hospital Regional Universitario de Malaga ? Hospital General, Málaga, Spain RECRUITING -> WITHDRAWN"
+  registry_last_updated: "2026-12-04"
+  city: "Málaga"
+  country: "Spain"
+  facility: "Hospital Regional Universitario de Malaga ? Hospital General"
+  site_status: "WITHDRAWN"
+  registry_url: "https://clinicaltrials.gov/study/NCT07174310"
 - date_observed: 2026-11-25
   registry_id: "ISRCTN16806940"
   trial: "DAPA-PD"

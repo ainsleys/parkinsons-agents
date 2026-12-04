@@ -451,7 +451,7 @@ NCT07174310:
   name: "PARAISO"
   registry_id: "NCT07174310"
   registry_status: RECRUITING
-  registry_last_updated: 2026-11-05
+  registry_last_updated: 2026-12-04
   site_count: 192
   countries:
     "United States": 53
@@ -590,7 +590,7 @@ NCT07174310:
     - {facility: "Hospital Ruber Juan Bravo", city: "Madrid", state: null, country: "Spain", status: "RECRUITING"}
     - {facility: "Hospital Universitario de La Princesa", city: "Madrid", state: null, country: "Spain", status: "RECRUITING"}
     - {facility: "Hospital Univ 12 de Octubre", city: "Madrid", state: null, country: "Spain", status: "RECRUITING"}
-    - {facility: "Hospital Regional Universitario de Malaga ? Hospital General", city: "Málaga", state: null, country: "Spain", status: "RECRUITING"}
+    - {facility: "Hospital Regional Universitario de Malaga ? Hospital General", city: "Málaga", state: null, country: "Spain", status: "WITHDRAWN"}
     - {facility: "Hospital Universitario Virgen del Rocio", city: "Seville", state: null, country: "Spain", status: "RECRUITING"}
     - {facility: "Hospital General Universitario de Elche", city: "Elche", state: "Alicante", country: "Spain", status: "RECRUITING"}
     - {facility: "Hospital General De Catalunya", city: "Sant Cugat del Vallès", state: "Barcelona", country: "Spain", status: "RECRUITING"}

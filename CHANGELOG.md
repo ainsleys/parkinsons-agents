@@ -2,6 +2,10 @@
 
 Newest first. Agents can poll this file to see what changed.
 
+## 2026-12-04 (registry changes, automated)
+
+- **PARAISO** (NCT07174310): Hospital Regional Universitario de Malaga ? Hospital General, Málaga, Spain RECRUITING -> WITHDRAWN. Registry updated 2026-12-04; needs re-verification in `data/trials.yaml`.
+
 ## 2026-11-25 (registry changes, automated)
 
 - **DAPA-PD** (ISRCTN16806940): recruitment start 2025-02-01 -> 2026-02-02. Registry updated date not given; needs re-verification in `data/trials.yaml`.

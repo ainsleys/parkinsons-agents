@@ -556,7 +556,7 @@ NCT07174310:
   name: "PARAISO"
   registry_url: "https://clinicaltrials.gov/study/NCT07174310"
   registry_status: RECRUITING
-  registry_last_updated: 2026-11-05
+  registry_last_updated: 2026-12-04
   central_contacts:
     - {role: "contact", phone: "888-662-6728 (U.S. and Canada)", email: "global-roche-genentech-trials@gene.com", registry_note: "Reference Study ID Number: BN44715 https://forpatients.roche.com/ No attachments to email below."}
     - {role: "contact", registry_note: "Fastest response: use the inquiry form. https://www.gene.com/contact-us/submit-medical-inquiry"}
