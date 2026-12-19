@@ -591,8 +591,9 @@ ISRCTN17799294:
   registry_status: "recruiting (derived from recruitment dates)"
   registry_last_updated: null
   central_contacts:
-    - {name: "Dr EJS ACT-PD Trial Team at MRC CTU", role: "public, scientific", email: "mrcctu.ejsactpd@ucl.ac.uk"}
+    - {name: "Dr EJS ACT-PD Trial Team at UCL InCTU", role: "scientific", email: "mrcctu.ejsactpd@ucl.ac.uk"}
     - {name: "Prof Thomas Foltynie", role: "principal investigator", phone: "+44 (0)203 4488726", email: "t.foltynie@ucl.ac.uk"}
     - {name: "Prof Camille Carroll", role: "principal investigator", email: "camille.carroll@newcastle.ac.uk"}
+    - {name: "None EJS ACT-PD Enquiries", role: "public", email: "uclh.ejs.actpd.enquiries@nhs.net"}
   sites_with_contacts: 0
   site_contacts: []

@@ -2,6 +2,11 @@
 
 Newest first. Agents can poll this file to see what changed.
 
+## 2026-12-19 (registry changes, automated)
+
+- **EJS ACT-PD platform trial** (ISRCTN17799294): recruitment start 2025-09-01 -> 2025-09-12. Registry updated date not given; needs re-verification in `data/trials.yaml`.
+- **EJS ACT-PD platform trial** (ISRCTN17799294): inclusion or exclusion text changed; re-verify the eligibility block in data/trials.yaml. Registry updated date not given; needs re-verification in `data/trials.yaml`.
+
 ## 2026-12-04 (registry changes, automated)
 
 - **PARAISO** (NCT07174310): Hospital Regional Universitario de Malaga ? Hospital General, Málaga, Spain RECRUITING -> WITHDRAWN. Registry updated 2026-12-04; needs re-verification in `data/trials.yaml`.

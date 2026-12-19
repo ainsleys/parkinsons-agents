@@ -1,5 +1,5 @@
 <allTrials totalCount="1" xmlns="http://www.67bricks.com/isrctn"><fullTrial>
-  <trial lastUpdated="2026-11-16T17:06:48.222706603Z" version="75" isPublished="true" publicIdentifierType="isrctn" publicIdentifierCanonical="ISRCTN17799294" publicIdentifierDateAssigned="2025-02-24T13:33:07.420873Z">
+  <trial lastUpdated="2026-12-18T16:17:33.715622752Z" version="77" isPublished="true" publicIdentifierType="isrctn" publicIdentifierCanonical="ISRCTN17799294" publicIdentifierDateAssigned="2025-02-24T13:33:07.420873Z">
     <isrctn dateAssigned="2025-02-24T13:33:07.420873Z">17799294</isrctn>
     <trialDescription thirdPartyFilesAcknowledgement="false">
       <acknowledgment>true</acknowledgment>
@@ -68,14 +68,15 @@ EJS ACT-PD Trial Team at MRC CTU, mrcctu.ejsactpd@ucl.ac.uk</plainEnglishSummary
 16. Participant feedback collected at the end of trial participation via exit interview with an individual external to their study site.</secondaryOutcome>
       <ethicsApprovalRequired>Ethics approval required</ethicsApprovalRequired>
       <ethicsCommittees>
-	<ethicsCommittee id="9f42ebdf-9129-4acb-a381-823321b55cd7" approvalStatus="approved" statusDate="2025-02-22T00:00:00.000Z">
-	  <committeeName>-</committeeName>
+	<ethicsCommittee id="9f42ebdf-9129-4acb-a381-823321b55cd7" approvalStatus="approved" statusDate="2025-02-20T00:00:00.000Z">
+	  <committeeName>London - Fulham Research Ethics Committee</committeeName>
 	  <contactDetails>
-	    <address>-</address>
-	    <city>-</city>
+	    <address>2 Redman Place 
+Stratford</address>
+	    <city>London</city>
 	    <state/>
 	    <country>United Kingdom</country>
-	    <zip>-</zip>
+	    <zip>E20 1JQ</zip>
 	    <telephone xmlns:ssb="http://www.67bricks.com/isrctn/functions"/>
 	    <email xmlns:ssb="http://www.67bricks.com/isrctn/functions"/>
 	  </contactDetails>
@@ -109,6 +110,8 @@ EJS ACT-PD Trial Team at MRC CTU, mrcctu.ejsactpd@ucl.ac.uk</plainEnglishSummary
       <recruitmentCountries>
 	<country>United Kingdom</country>
 	<country>England</country>
+	<country>Northern Ireland</country>
+	<country>Scotland</country>
 	<country>Wales</country>
       </recruitmentCountries>
       <trialCentres>
@@ -477,10 +480,24 @@ Colney</address>
       <participantTypes>
 	<participantType>Patient</participantType>
       </participantTypes>
-      <inclusion>1. Diagnosis by neurologist, movement disorders specialist or appropriately experienced clinician of clinically established or clinically probable PD in the clinician’s opinion. In the presence of any diagnostic doubt, the Movement Disorder Society diagnostic criteria will be applied.
+      <inclusion>Current inclusion criteria as of 18/12/2026:
+1. Diagnosis by neurologist, movement disorders specialist or appropriately experienced clinician of clinically established or clinically probable PD in the clinician’s opinion. In the presence of any diagnostic doubt, the Movement Disorder Society diagnostic criteria will be applied.
+2. Diagnosed with Parkinson’s disease at age 30 years or older, no upper age limit.
+3. Currently on Parkinson’s medication (levodopa-containing preparations or dopamine agonists, used either as single agents or in combination) for at least 2 months prior to screening visit.
+4. Female participants who are women of childbearing potential (WOCP) must have confirmation of a negative pregnancy test at screening visit. See Table 1 and Section 6.6.4 for details on pregnancy testing.
+5. Female participants who are WOCP and male participants and their partners who are WOCP must be taking highly effective contraceptive treatment(s). See Section 6.6.4 for details on pregnancy and Appendix 1 for details on highly effective contraception.
+6. Documented informed consent.
+7. Eligible for at least one of the active treatment arms (See Section 3.2.1 for treatment-specific exclusions).
+8. Randomisation should ideally take place within 3 weeks of the screening visit but no later than 4 weeks after the screening visit.
+9. If a participant is being re-randomised into the trial, additional timing of entry requirements must also be met:
+9.1. For participants being re-randomised after completing 156 weeks’ follow-up and the arm was not closed due to lack of activity, a 26-week washout period from last dose of IMP must be completed before their screening visit. If the primary analysis indicates that the IMP was ineffective then this washout period can be reduced to 6 weeks.
+9.2. For participants being re-randomised following treatment arm termination due to lack of activity, a 6-week washout period from their last dose of IMP must be completed prior to screening assessment.
+
+Previous inclusion criteria:
+1. Diagnosis by neurologist, movement disorders specialist or appropriately experienced clinician of clinically established or clinically probable PD in the clinician’s opinion. In the presence of any diagnostic doubt, the Movement Disorder Society diagnostic criteria will be applied.
 2. Diagnosed with Parkinson’s disease at age 30 years or older, no upper age limit.
 3. Currently on Parkinson’s medication (levodopa-containing preparations or dopamine agonists, used either as single agents or in combination) for at least 2 months prior to the screening visit.
-4. Female participants who are women of child-bearing potential (WOCP) must have confirmation of a negative pregnancy test at the screening visit. See Protocol Table 1 and Section 6.6.4 for details on pregnancy testing.
+4. Female participants who are women of childbearing potential (WOCP) must have confirmation of a negative pregnancy test at the screening visit. See Protocol Table 1 and Section 6.6.4 for details on pregnancy testing.
 5. Female participants who are WOCP and male participants with partners who are WOCP must be taking appropriate contraceptive treatment(s). See Protocol Section 6.6.4 for details on pregnancy and Appendix 1 for details on acceptable contraception.
 6. Documented informed consent.
 7. Eligible for at least one of the active treatment arms (see treatment-specific exclusions). 
@@ -494,7 +511,70 @@ Colney</address>
       <gender>All</gender>
       <targetEnrolment>1200</targetEnrolment>
       <totalFinalEnrolment>0</totalFinalEnrolment>
-      <exclusion>1. Diagnosis or suspicion of other cause for parkinsonism such as atypical parkinsonism, dystonic tremor, essential tremor, or drug-induced parkinsonism.
+      <exclusion>Current exclusion criteria as of 18/12/2026:
+1. Diagnosis or suspicion of other cause for parkinsonism such as atypical parkinsonism, dystonic tremor, essential tremor, drug-induced parkinsonism.
+2. Known carriers of recessive PD gene mutations PRKN, PINK1 or DJ1 (based on previous medical tests/notes).
+3. Clinical diagnosis of dementia or MoCA &lt;21 at screening visit.
+4. Currently in another ongoing interventional trial or exposure to any IMP within an experimental interventional trial within 6 months prior to screening visit (exception for EJS ACT-PD participants that are being re-randomised due to treatment arm termination following lack of activity as only a 6-week wash out period is required).
+5. Unable or unwilling to comply with study requirements. For example, unable to complete the MDS-UPDRS in one of the approved available translated languages.
+6. Diagnosis of clinically significant depression that is not appropriately treated or &gt;14 on PHQ-9 at screening visit.
+7. Current suicidal ideation within one year prior to the screening visit as evidenced by answering "yes" to Questions 4 or 5 on the suicidal ideation portion of the Columbia-Suicide Severity Rating Scale (C-SSRS).
+8. Participants who have had deep brain stimulation (DBS) or on a waiting list for brain surgery including deep brain stimulation and/or currently taking or on a waiting list for advanced therapies for Parkinson’s disease (such as any infusion therapy).
+9. Monotherapy with monoamine oxidase-B inhibitor (MAO-BI).
+10. Previous exposure to any of the currently recruiting or imminently planned IMPs (or direct derivatives/closely related compounds) within 6 months prior to screening visit or previous intolerance of any of the IMPs.
+11. Participant has any concurrent medical condition, abnormal laboratory tests, progressive neurological disorder or uncontrolled, clinically significant systemic disease that, in the opinion of the Investigator, could cause study participation to be detrimental to the participant (e.g., end stage renal failure, severe heart failure, unstable angina, uncontrolled hypertension or uncontrolled orthostatic hypotension, severe liver disease, uncontrolled diabetes, or severe anaemia).
+12. Pregnant or breastfeeding or intending to become pregnant during the study or within 70 days after the final dose of study drug.
+13. Confirmed diagnosis of cancer and is requiring active management of that cancer and/or in the view of the local team, the diagnosis and/ or its treatment may compromise their ability to remain participating in the trial for 156 weeks or tolerate any of the active treatments.
+14. Participants with hepatobiliary disorders or abnormal liver function tests at the screening visit consisting of one of the following:
+14.1. ALT or AST &gt;2x the upper limit of normal
+14.2. Total serum bilirubin &gt;1.5x ULN (except for participants with Gilbert’s disease, for whom the upper limit of serum bilirubin is 51.3 μmol/l)
+15. Participants with a history of alcohol/drug abuse/dependence within the 3 years prior to screening visit.
+16. Participants currently using alpha blockers other than tamsulosin (alfuzosin, silodosin, prazosin, terazosin, and doxazosin), including natural supplements with this action (e.g. yohimbine).
+
+Treatment-specific exclusion criteria:
+In addition to the core inclusion and exclusion criteria, there are arm-specific eligibility criteria for each arm to determine to which arms a participant can be randomised.
+
+Telmisartan-specific exclusion criteria:
+1. Participants currently taking sartans (AT1 angiotensin receptor antagonists), aliskiren, ACE inhibitors or potassium sparing diuretics. A patient that is on an ACE inhibitor or a sartan other than telmisartan eg candesartan or losartan can be recruited into the terazosin, UDCA or placebo arm.
+2. Participants with a known hypersensitivity or intolerance to sartans (AT1RAs)
+3. Participants with a history of angioedema. (Angioedema is a potentially life-threatening condition causing swelling of the skin and subcutaneous tissues often including the lips or tongue)
+4. Participants with known aortic or mitral stenosis that the investigator judges to make telmisartan use potentially unsafe.
+5. Participants with known renal artery stenosis.
+6. Participants with hyperkalaemia (serum potassium (K+) level of ≥ 5.5 mmol/l). If hyperkalaemia is identified, one re-screening will be allowed, either within 4 weeks or after identification and treatment of precipitants.
+7. Participants currently taking lithium or taken within the previous 6 months.
+8. Participants with either of the following:
+8.1. Sitting systolic blood pressure (SBP) less than 100 mmHg or sitting diastolic blood pressure (DBP) less than 50 mmHg, irrespective of symptoms
+8.2. Orthostatic hypotension manifesting as any of the following:
+8.2.1. Decrease in BP &gt; 20 mmHg systolic or &gt; 10 mmHg diastolic on supine to standing, associated with clinical symptoms
+8.2.2. Decrease in BP &gt;30 mmHg systolic and/or BP &gt;15 mmHg diastolic on supine to standing regardless of symptoms
+8.2.3. If the lowest BP on standing is less than 100 mmHg or lowest diastolic on standing is less than 50 mmHg
+Blood pressure is recorded after three minutes lying down, one minute after standing, and three minutes after standing. If this exclusion criteria is met at either the 1 minute or 3 minutes time point, then the participant would be excluded.
+If, in the assessing clinician’s opinion, the postural BP drop is attributable to transient/reversible factors (e.g., related to use of antihypertensives, dehydration, elevated room temperature, postprandial state), one repeated orthostatic BP assessment is allowed once those factors are addressed; additional re-screening will be allowed if the participant has their hypotension/orthostatic hypotension treated.
+
+Terazosin-specific exclusion criteria:
+1. Participants with rare hereditary problems of galactose intolerance, total lactase deficiency or glucose-galactose malabsorption.
+2. Participants with a known sensitivity to quinazolines e.g. alfuzosin, silodosin, prazosin, terazosin, and doxazosin, erlotinib, gefitinib, afatinib, lapatinib, and vandetanib.
+3. Participants using Strong CYP3A4 Inhibitors either currently taking or planned courses for ongoing clinical indication (e.g., ritonavir, Paxlovid, itraconazole, ketoconazole (unless topical), clarithromycin).
+4. Participants with either of the following:
+4.1. Sitting systolic blood pressure (SBP) less than 100 mmHg or sitting diastolic blood pressure (DBP) less than 50 mmHg, irrespective of symptoms
+4.2. Orthostatic hypotension manifesting as any of the following:
+4.2.1. Decrease in BP &gt; 20 mmHg systolic or &gt; 10 mmHg diastolic on supine to standing, associated with clinical symptoms
+4.2.2. Decrease in BP &gt;30 mmHg systolic and/or BP &gt;15 mmHg diastolic on supine to standing regardless of symptoms
+4.2.3. If the lowest BP on standing is less than 100 mmHg or lowest diastolic on standing is less than 50 mmHg
+Blood pressure is recorded after three minutes lying down, one minute after standing, and three minutes after standing. If this exclusion criteria is met at either the 1 minute or 3 minutes time point, then the participant would be excluded.
+If, in the assessing clinician’s opinion, the postural BP drop is attributable to transient/reversible factors (e.g. related to use of antihypertensives, dehydration, elevated room temperature, postprandial state), one repeated orthostatic BP assessment is allowed once those factors are addressed; additional re-screening will be allowed if the participant has their hypotension/orthostatic hypotension treated.
+
+UDCA-specific exclusion criteria:
+1. Current or previous diagnosis of liver disease, in particular primary biliary cholangitis, judged to be significant by the clinical investigator
+2. Hypersensitivity to bile acids
+3. Current or previous diagnosis of gall bladder disease judged significant by the clinical investigator.
+4. Participants using colestyramine, colestipol or antacids containing aluminium hydroxide and/or smectite (aluminium oxide), because these preparations bind ursodeoxycholic acid in the intestine and thereby inhibit its absorption and efficacy
+5. Participants currently using ciclosporin, nitrendipine or dapsone for the treatment of concomitant, general medical conditions.
+6. Weight less than 50 kg
+
+
+Previous exclusion criteria:
+1. Diagnosis or suspicion of other cause for parkinsonism such as atypical parkinsonism, dystonic tremor, essential tremor, or drug-induced parkinsonism.
 2. Known carriers of recessive PD gene mutations PRKN, PINK1 or DJ1 (based on previous medical tests/notes).
 3. Clinical diagnosis of dementia or MoCA &lt;21 at screening visit.
 4. Currently in another ongoing interventional trial or exposure to any IMP within an experimental interventional trial within 6 months prior to screening visit (exception for EJS ACT-PD participants that are being re-randomised due to treatment arm termination following lack of activity as only a 6-week washout period is required.)
@@ -531,7 +611,7 @@ TERAZOSIN
 1. Participants currently using alpha blockers other than tamsulosin (alfuzosin, silodosin, prazosin, terazosin, and doxazosin), including natural supplements with this action (e.g. yohimbine).
 2. Participants with rare hereditary problems of galactose intolerance, total lactase deficiency or glucose-galactose malabsorption.
 3. Participants with a known sensitivity to quinazolines e.g. alfuzosin, silodosin, prazosin, terazosin, doxazosin, erlotinib, gefitinib, afatinib, lapatinib, and vandetanib.</exclusion>
-      <recruitmentStart>2025-09-01T00:00:00.000Z</recruitmentStart>
+      <recruitmentStart>2025-09-12T00:00:00.000Z</recruitmentStart>
       <recruitmentEnd>2029-06-30T00:00:00.000Z</recruitmentEnd>
       <recruitmentStartStatusOverride/>
       <recruitmentStatusOverride/>
@@ -545,7 +625,43 @@ TERAZOSIN
     </conditions>
     <interventions>
       <intervention>
-	<description>The EJS ACT-PD trial has three treatment arms: placebo, telmisartan and terazosin. All treatment arms are in addition to Standard of Care.
+	<description>Current interventions as of 18/12/2026:
+The EJS ACT-PD trial has five treatment arms:
+Arm A: Standard of Care (SoC) plus placebo matched to telmisartan and terazosin
+Arm B: SoC plus telmisartan
+Arm C: SoC plus terazosin
+Arm D: SoC plus ursodeoxycholic acid (UDCA)
+Arm E: SoC plus placebo matched to UDCA
+
+As EJS ACT-PD is a blinded trial, Arms A, B and C will be visually matched and dispensed at the same frequency (tablets / day) to maintain blinding (once daily regimen). Arms D and E will be visually matched and dispensed at the same frequency (tablets / day) to maintain blinding (three times daily regimen).
+
+Following randomisation, participants will complete a 5-week titration phase.
+For Arms A, B and C (once daily regimen), titration involves taking one capsule a day. During the titration phase (weeks 1 to 5) participants will be dispensed one bottle per week during the titration phase labelled 1, 2, 3 etc to correspond with the week. The bottles will contain the following IMP doses:
+Placebo – Week 1-5: one capsule per day
+Telmisartan – Week 1-3: one 20 mg capsule per day; Week 4-5: one 40 mg capsule per day
+Terazosin – Week 1: one 1 mg capsule per day; Week 2: one 2 mg capsule per day; Week 3: one 3 mg capsule per day; Week 4: one 4 mg capsule per day; Week 5: one 5 mg capsule per day
+
+For Arms D and E (three times daily regimen), participants will be dispensed cartons with blister cards of 25 tablets. The number of blister cards in each carton will differ depending on weight category:
+Weight band 50 – 64.99 kg: week 1: 500 mg od (1 tablet); week 2: 500 mg bd (2 tablets), week 3-5: 500 mg tds (3 tablets)
+Weight band 65 – 80.99 kg: week 1: 500 mg od (1 tablet); week 2: 500 mg bd (2 tablets), week 3: 500 mg tds (3 tablets); week 4-5: 1000 mg – 500 mg – 500 mg (2 tablets for first dose, 1 tablet each for second and third dose)
+Weight band &gt;=81k: week 1: 500 mg od (1 tablet); week 2: 500 mg bd (2 tablets), week 3: 500 mg tds (3 tablets); week 4: 1000 mg – 500 mg – 500 mg (2 tablets for first dose, 1 tablet each for second and third dose); week 5: 1000 mg – 1000 mg – 500 mg (2 tablets each for first and second dose, 1 tablet for third dose)
+
+If the participant tolerates the IMP dose during the titration phase, they will continue onto the treatment phase, if they are happy to do so. The treatment phase also involves taking treatment daily for up to 36 months at the following doses:
+Placebo (Once Daily Regimen)– one capsule per day
+Telmisartan – one 40 mg capsule per day
+Terazosin – one 5 mg capsule per day
+UDCA - Weight band 50 – 64.99 kg = 500 mg tds (three tablets in total per day); Weight band 65 – 80.99 kg = 1000 mg – 500 mg – 500 mg (two tablets for first dose, one tablet each for second and third dose); Weight band &gt;=81 kg = 1000 mg – 1000 mg – 500 mg (two tablets for the first dose, two tablets for the second dose, one tablet for the third dose)
+Placebo (three times a day regimen) - Weight band 50 – 64.99 kg =Placebo tds (three tablets in total per day); Weight band 65 – 80.99 kg = Two placebo tablets for first dose, one placebo tablet each for second and third dose; Weight band &gt;=81 kg = Two placebo tablets for the first dose, two placebo tablets for the second dose, one placebo tablet for the third dose
+
+The screening visit will be conducted in person with all remaining visits being completed remotely, if the participant wishes. Following the remote baseline appointment, participants will be contacted twice yearly for follow-up visits with additional telephone calls during the titration phase, at 3 months and 9 months during the first year of participation. The study visits will include questionnaires, an assessment of Parkinson’s symptoms and a discussion of any side effects.
+
+The EJS ACT-PD Trial will use randomised double-blind, placebo-controlled comparisons. Participants will be randomly assigned equally to each of the actively recruiting treatment arms for which they are eligible. Randomisation will use minimisation. For participants eligible for all active treatment arms, the ratio between the five arms will be 1:1:1:1:1. If participants are ineligible for a specific active treatment arm, they can be assessed for eligibility and randomised to other arms for which they are eligible. For participants eligible for only one active treatment arm, the ratio between that arm and the corresponding placebo arm will be 1:1.
+
+Participants will be randomised at each site via the EJS ACT-PD eDC System, a centrally managed system hosted by UCL InCTU, accessible to authorised members of the research teams at recruiting site using a web-based interface. Eligibility and consent will be verified before each participant is randomised and is then confirmed within the system at the time of randomisation.
+
+
+Previous interventions:
+The EJS ACT-PD trial has three treatment arms: placebo, telmisartan and terazosin. All treatment arms are in addition to Standard of Care.
 
 As EJS ACT-PD is a blinded trial, all participants will receive the same dosing regime and assessment schedule. Following randomisation, participants will complete a 5-week titration phase which involves taking one capsule a day. During the titration phase (weeks 1 to 5) participants will be dispensed one bottle per week during the titration phase labelled 1, 2, 3 etc to correspond with the week. The bottles will contain the following IMP doses:
 Placebo – Week 1-5: one capsule per day 
@@ -563,7 +679,7 @@ The EJS ACT-PD Trial will use randomised double-blind, placebo-controlled compar
 Participants will be randomised at each site via the EJS ACT-PD eDC System, a centrally managed system hosted by MRC CTU, accessible to authorised members of the research teams at recruiting site using a web-based interface. Eligibility and consent will be verified before each participant is randomised and is then confirmed within the system at the time of randomisation.</description>
 	<interventionType>Drug</interventionType>
 	<phase>Phase III</phase>
-	<drugNames>Telmisartan, terazosin</drugNames>
+	<drugNames>Telmisartan, terazosin, UDCA</drugNames>
       </intervention>
     </interventions>
     <results>
@@ -609,6 +725,7 @@ Anonymised study data will be made available on appropriate data-sharing platfor
       <contactId>88feb389-7af8-4735-8112-81d48a2f6321</contactId>
       <contactId>0b619218-0bd9-42a7-874d-ca87da442278</contactId>
       <contactId>5255e23d-4e3f-4f9b-8895-6144fa0b74c0</contactId>
+      <contactId>112a0ded-1873-4787-8f59-fa1658e91110</contactId>
       <sponsorId>aeeca261-0f97-452a-8090-b1c7c6be885e</sponsorId>
     </parties>
     <miscellaneous xmlns:ssb="http://www.67bricks.com/isrctn/functions">
@@ -618,15 +735,14 @@ Anonymised study data will be made available on appropriate data-sharing platfor
   </trial>
   <contact id="88feb389-7af8-4735-8112-81d48a2f6321">
     <title>Dr</title>
-    <forename>EJS ACT-PD Trial Team</forename>
-    <surname>at MRC CTU</surname>
+    <forename>EJS ACT-PD</forename>
+    <surname>Trial Team at UCL InCTU</surname>
     <orcid/>
     <contactTypes>
-      <contactType>Public</contactType>
       <contactType>Scientific</contactType>
     </contactTypes>
     <contactDetails>
-      <address>MRC CTU at UCL ICTM 2nd Floor
+      <address>UCL InCTU at UCL ICTM 2nd Floor
 90 High Holborn</address>
       <city>London</city>
       <state/>
@@ -676,6 +792,25 @@ Campus for Ageing and Vitality</address>
       <zip>NE4 5PL</zip>
       <telephone xmlns:ssb="http://www.67bricks.com/isrctn/functions">-</telephone>
       <email xmlns:ssb="http://www.67bricks.com/isrctn/functions">camille.carroll@newcastle.ac.uk</email>
+    </contactDetails>
+    <privacy>Public</privacy>
+  </contact>
+  <contact id="112a0ded-1873-4787-8f59-fa1658e91110">
+    <title>None</title>
+    <forename>EJS ACT-PD</forename>
+    <surname>Enquiries</surname>
+    <orcid/>
+    <contactTypes>
+      <contactType>Public</contactType>
+    </contactTypes>
+    <contactDetails>
+      <address>University College London Hospital</address>
+      <city>London</city>
+      <state/>
+      <country>United Kingdom</country>
+      <zip>NW1 2BU</zip>
+      <telephone xmlns:ssb="http://www.67bricks.com/isrctn/functions">-</telephone>
+      <email xmlns:ssb="http://www.67bricks.com/isrctn/functions">uclh.ejs.actpd.enquiries@nhs.net</email>
     </contactDetails>
     <privacy>Public</privacy>
   </contact>

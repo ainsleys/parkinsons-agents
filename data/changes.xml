@@ -3,8 +3,22 @@
 <title>Parkinson's trial registry changes</title>
 <link href="https://github.com/ainsleys/parkinsons-agents/blob/main/data/changes.yaml"/>
 <id>https://github.com/ainsleys/parkinsons-agents/data/changes.xml</id>
-<updated>2026-12-04T06:30:00Z</updated>
+<updated>2026-12-19T06:30:00Z</updated>
 <author><name>registry-bot (scripts/pull_registry.py)</name></author>
+<entry>
+<title>EJS ACT-PD platform trial: date change</title>
+<link href="https://www.isrctn.com/ISRCTN17799294"/>
+<id>https://github.com/ainsleys/parkinsons-agents/changes/ISRCTN17799294/2026-12-19/date_change/666d7282</id>
+<updated>2026-12-19T06:30:00Z</updated>
+<summary>recruitment start 2025-09-01 -&gt; 2025-09-12 (registry record updated date not given; navigation, not medical advice; a human re-verifies before the guide changes)</summary>
+</entry>
+<entry>
+<title>EJS ACT-PD platform trial: eligibility change</title>
+<link href="https://www.isrctn.com/ISRCTN17799294"/>
+<id>https://github.com/ainsleys/parkinsons-agents/changes/ISRCTN17799294/2026-12-19/eligibility_change/c3865592</id>
+<updated>2026-12-19T06:30:00Z</updated>
+<summary>inclusion or exclusion text changed; re-verify the eligibility block in data/trials.yaml (registry record updated date not given; navigation, not medical advice; a human re-verifies before the guide changes)</summary>
+</entry>
 <entry>
 <title>PARAISO: site status change</title>
 <link href="https://clinicaltrials.gov/study/NCT07174310"/>

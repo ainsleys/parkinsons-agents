@@ -692,7 +692,7 @@ ISRCTN17799294:
   registry_id: "ISRCTN17799294"
   registry_status: "recruiting (derived from recruitment dates)"
   registry_last_updated: null
-  recruitment_start: "2025-09-01"
+  recruitment_start: "2025-09-12"
   recruitment_end: "2029-06-30"
   site_count: 40
   countries:
